@@ -1,0 +1,20 @@
+3
+frame 0, synthetic Atomlyze example, angstroms
+O 0.0000 0.0000 0.0000
+H 0.7586 0.0000 0.5043
+H -0.7586 0.0000 0.5043
+3
+frame 1, synthetic Atomlyze example, angstroms
+O 1.0000 0.0000 0.0000
+H 1.6570 0.3793 0.5043
+H 0.3430 -0.3793 0.5043
+3
+frame 2, synthetic Atomlyze example, angstroms
+O 1.0000 0.0000 0.0000
+H 1.4293 0.7436 0.5543
+H 0.6207 -0.6570 0.5043
+3
+frame 3, synthetic Atomlyze example, angstroms
+O 1.0000 0.0000 0.0000
+H 1.0000 0.7586 0.5043
+H 1.0000 -0.7586 0.5043

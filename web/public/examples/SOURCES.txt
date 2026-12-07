@@ -1,0 +1,29 @@
+Atomlyze built-in examples (loaded only when a visitor chooses "Try an example"; never uploaded)
+
+Synthetic, authored for Atomlyze (no third-party content): water.xyz,
+water-trajectory.xyz (rigid rotations plus one stretched O-H frame). Water coordinates are in angstroms; the example state is neutral
+singlet (charge 0, multiplicity 1), stated by the example, not inferred.
+
+Public calculation outputs from cclib (https://github.com/cclib/cclib), revision
+f90be37ffa1ab4cfec97495bdd01d670ca329f17, BSD 3-Clause license (text in /runtime/THIRD-PARTY-NOTICES.txt):
+orca6-ir.out (ORCA 6.0.1 frequencies and IR), orca6-td.out (ORCA 6.0.0 TD-DFT),
+gaussian16-td.out (Gaussian 16 A.03 TD-DFT), gaussian16-polar.out (Gaussian 16 A.03 HF/STO-3G Polar,
+tryptophan), gaussian16-dvb-sp.fchk (Gaussian 16 B3LYP/STO-3G formatted checkpoint,
+divinylbenzene), gaussian16-raman.out (Gaussian 16 A.03 B3LYP/STO-3G freq=raman: IR and
+Raman), molden57-water-rhf.molden (RHF/STO-3G water from a GAMESS-US 2018 run, written
+by Molden 5.7; cclib test/io/data/molden5.7_water_mp2.molden). Path tokens sanitized and line endings normalized;
+no scientific values edited.
+The hole-electron example uses gaussian16-dvb-sp.fchk together with gaussian16-td.out: the TD
+calculation restarted from the same checkpoint (guess=read geom=allcheck; identical SCF energy).
+The UV-Vis examples are achiral (divinylbenzene), so their ECD is zero; the tool says so.
+
+SHA-256:
+3e47e71d511400a9738e2bd1b2c40c438b64541f39175788fe41f83ef33acf58  gaussian16-polar.out
+1676eea26ed506e073349cc557e1aeef145c4d73b96b731e38840433453f105e  gaussian16-td.out
+c7c3c1079edca00eb3496af6191291a3addb9011273a89b00e4f0b11ca8b5e0a  gaussian16-dvb-sp.fchk
+2ba7a546a8e7da2bc540731e117837c6e73858a8a2921a760aa9a6a335c86d19  gaussian16-raman.out
+cb8122dd59d40c4c960e86b85ba79ae89654f03a5502edb069ad02e301f9f2f1  molden57-water-rhf.molden
+a651596dc45bca937d573440cbe7386f623231edd367522ecf27c2ddd0bb043a  orca6-ir.out
+8d98a933cac9aa6102364d25282587799f895fe33704608c6a798dccc63af7e8  orca6-td.out
+5207c19116b3cba01159507091679596fdbaf2338d315123f54c1279e6f73048  water-trajectory.xyz
+23216556df5307214804cbb99959fb55b37a20eca35bcc5838ba8a3f41c5d28e  water.xyz

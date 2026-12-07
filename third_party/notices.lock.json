@@ -1,0 +1,20 @@
+[
+  {
+    "component": "pyodide",
+    "version": "314.0.7",
+    "source_url": "https://raw.githubusercontent.com/pyodide/pyodide/b1e4fcc2488962f6360a97f19b9982d6fdb5d16f/LICENSE",
+    "source_revision": "b1e4fcc2488962f6360a97f19b9982d6fdb5d16f",
+    "source_tree": "https://github.com/pyodide/pyodide/tree/b1e4fcc2488962f6360a97f19b9982d6fdb5d16f",
+    "file": "third_party/notices/pyodide-LICENSE.txt",
+    "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+  },
+  {
+    "component": "cpython",
+    "version": "v3.14.2",
+    "source_url": "https://raw.githubusercontent.com/python/cpython/df793163d5821791d4e7caf88885a2c11a107986/LICENSE",
+    "source_revision": "df793163d5821791d4e7caf88885a2c11a107986",
+    "source_tree": "https://github.com/python/cpython/tree/df793163d5821791d4e7caf88885a2c11a107986",
+    "file": "third_party/notices/cpython-LICENSE.txt",
+    "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+  }
+]
